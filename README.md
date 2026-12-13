@@ -17,7 +17,7 @@ Write in rich text, keep plain Markdown underneath.
 <p align="center">
 <img alt="macOS 26+" src="https://img.shields.io/badge/macOS-26%2B-black?logo=apple">
 <img alt="Swift" src="https://img.shields.io/badge/Swift-SwiftUI-orange?logo=swift&logoColor=white">
-<img alt="Version" src="https://img.shields.io/badge/version-1.7.1-6E56CF">
+<img alt="Version" src="https://img.shields.io/badge/version-1.7.4-6E56CF">
 </p>
 
 ---
